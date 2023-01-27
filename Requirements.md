@@ -1,4 +1,21 @@
 # Requirements to install Ansible.
+
+Personally, I prefer to install Ansible in a virtual environment (venv), using `pip`. However, the methods below should also work just fine.<br>
+To install in a venv:
+```
+python -m venv /your/preferred/path/ansible
+```
+To activate the venv:
+```
+source /path/you/chose/bin/activate
+```
+Perform installation:
+```
+pip install --upgrade ansible
+```
+<br>
+<br>
+
 From Ansible's [official documentation](https://docs.ansible.com/ansible/latest/installation_guide/intro_installation.html):
 
 ***
